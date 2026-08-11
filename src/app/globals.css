@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf6f0;
+  --color-paper-2: #f3ece1;
+  --color-ink: #221a14;
+  --color-ink-soft: #5c5248;
+  --color-line: #e4d9c9;
+  --color-primary: #b45309;
+  --color-primary-strong: #92400e;
+  --color-primary-soft: #fdeed9;
+  --color-safe: #15803d;
+  --color-safe-soft: #e7f6ec;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fdeaea;
+  --color-info: #1d4ed8;
+  --color-info-soft: #e8eefd;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-info);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.container-max {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.625rem 1.25rem;
+    border-radius: 0.75rem;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color 120ms ease, transform 120ms ease, box-shadow 120ms ease;
+    border: 2px solid transparent;
+    text-decoration: none;
+    color: var(--color-ink);
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+  .btn-primary {
+    background: var(--color-primary);
+    color: #fff;
+    box-shadow: 0 2px 0 var(--color-primary-strong);
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--color-primary-strong); }
+
+  .btn-safe {
+    background: var(--color-safe);
+    color: #fff;
+    box-shadow: 0 2px 0 #0f5e2e;
+  }
+  .btn-safe:hover:not(:disabled) { background: #0f5e2e; }
+
+  .btn-danger {
+    background: var(--color-danger);
+    color: #fff;
+    box-shadow: 0 2px 0 #7f1414;
+  }
+  .btn-danger:hover:not(:disabled) { background: #7f1414; }
+
+  .btn-secondary {
+    background: var(--color-paper-2);
+    border-color: var(--color-line);
+  }
+  .btn-secondary:hover:not(:disabled) { background: var(--color-line); }
+
+  .btn-ghost {
+    background: transparent;
+    border-color: var(--color-line);
+  }
+  .btn-ghost:hover:not(:disabled) { background: var(--color-paper-2); }
+
+  .btn-lg { min-height: 3.5rem; font-size: 1.125rem; padding: 0.75rem 1.5rem; }
+
+  .input, .select, .textarea {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.625rem;
+    border: 2px solid var(--color-line);
+    background: #fff;
+    color: var(--color-ink);
+    font-size: 1rem;
+  }
+  .input:focus, .select:focus, .textarea:focus {
+    border-color: var(--color-info);
+    outline: none;
+  }
+  .textarea { min-height: 6rem; }
+
+  .label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.875rem;
+    margin-bottom: 0.35rem;
+    color: var(--color-ink);
+  }
+  .hint { font-size: 0.8rem; color: var(--color-ink-soft); margin-top: 0.25rem; }
+
+  .card {
+    background: #fff;
+    border: 2px solid var(--color-line);
+    border-radius: 1rem;
+    padding: 1.25rem;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  .badge-gray { background: #e7e2da; color: #51483f; }
+  .badge-amber { background: var(--color-primary-soft); color: var(--color-primary-strong); }
+  .badge-sky { background: #e0ecfb; color: #1e40af; }
+  .badge-green { background: var(--color-safe-soft); color: var(--color-safe); }
+  .badge-red { background: var(--color-danger-soft); color: var(--color-danger); }
+  .badge-blue { background: var(--color-info-soft); color: var(--color-info); }
+
+  .notice {
+    border-left: 4px solid var(--color-primary);
+    background: var(--color-primary-soft);
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .notice-danger {
+    border-left: 4px solid var(--color-danger);
+    background: var(--color-danger-soft);
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}

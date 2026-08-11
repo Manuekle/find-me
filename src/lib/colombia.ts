@@ -1,0 +1,46 @@
+// Departamentos y municipios principales de Colombia (datalist).
+// El formulario permite texto libre; esta lista es asistencia.
+
+export const DEPARTMENTS: string[] = [
+  "Amazonas", "Antioquia", "Arauca", "Atlántico", "Bolívar", "Boyacá", "Caldas", "Caquetá",
+  "Casanare", "Cauca", "Cesar", "Chocó", "Córdoba", "Cundinamarca", "Guainía", "Guaviare",
+  "Huila", "La Guajira", "Magdalena", "Meta", "Nariño", "Norte de Santander", "Putumayo",
+  "Quindío", "Risaralda", "San Andrés y Providencia", "Santander", "Sucre", "Tolima",
+  "Valle del Cauca", "Vaupés", "Vichada", "Bogotá D.C.",
+];
+
+export const MUNICIPALITIES_BY_DEPARTMENT: Record<string, string[]> = {
+  "Antioquia": ["Medellín", "Bello", "Itagüí", "Envigado", "Rionegro", "Apartadó", "Turbo", "Cañasgordas"],
+  "Atlántico": ["Barranquilla", "Soledad", "Malambo", "Puerto Colombia", "Sabanalarga"],
+  "Bogotá D.C.": ["Bogotá"],
+  "Bolívar": ["Cartagena", "Magangué", "Turbaco", "El Carmen de Bolívar"],
+  "Boyacá": ["Tunja", "Duitama", "Sogamoso", "Chiquinquirá", "Paipa"],
+  "Caldas": ["Manizales", "Villamaría", "Chinchiná", "La Dorada"],
+  "Caquetá": ["Florencia", "San Vicente del Caguán"],
+  "Casanare": ["Yopal", "Aguazul", "Villanueva"],
+  "Cauca": ["Popayán", "Santander de Quilichao", "Puerto Tejada", "Timbío"],
+  "Cesar": ["Valledupar", "Aguachica", "La Paz", "Codazzi"],
+  "Chocó": ["Quibdó", "Istmina", "Condoto", "Tadó"],
+  "Córdoba": ["Montería", "Cereté", "Lorica", "Tierralta", "Montelíbano"],
+  "Cundinamarca": ["Soacha", "Zipaquirá", "Chía", "Facatativá", "Girardot", "Fusagasugá", "Mosquera"],
+  "Guainía": ["Inírida"],
+  "Guaviare": ["San José del Guaviare", "Calamar"],
+  "Huila": ["Neiva", "Pitalito", "Garzón", "La Plata"],
+  "La Guajira": ["Riohacha", "Maicao", "Uribia", "San Juan del Cesar"],
+  "Magdalena": ["Santa Marta", "Ciénaga", "Fundación", "El Banco", "Aracataca"],
+  "Meta": ["Villavicencio", "Acacías", "Granada", "Puerto López", "Restrepo"],
+  "Nariño": ["Pasto", "Tumaco", "Ipiales", "Túquerres", "Samaniego"],
+  "Norte de Santander": ["Cúcuta", "Ocaña", "Pamplona", "Villa del Rosario", "Los Patios"],
+  "Putumayo": ["Mocoa", "Puerto Asís", "Orito", "Valle del Guamuez"],
+  "Quindío": ["Armenia", "Calarcá", "Montenegro", "Quimbaya"],
+  "Risaralda": ["Pereira", "Dosquebradas", "Santa Rosa de Cabal", "La Virginia"],
+  "San Andrés y Providencia": ["San Andrés", "Providencia"],
+  "Santander": ["Bucaramanga", "Floridablanca", "Girón", "Piedecuesta", "Barrancabermeja", "San Gil"],
+  "Sucre": ["Sincelejo", "Corozal", "Tolú", "Sampués"],
+  "Tolima": ["Ibagué", "Espinal", "Melgar", "Líbano", "Honda"],
+  "Valle del Cauca": ["Cali", "Palmira", "Buenaventura", "Tuluá", "Buga", "Cartago", "Jamundí", "Yumbo"],
+  "Vaupés": ["Mitú"],
+  "Vichada": ["Puerto Carreño", "Cumaribo"],
+  "Amazonas": ["Leticia", "Puerto Nariño"],
+  "Arauca": ["Arauca", "Saravena", "Tame"],
+};
